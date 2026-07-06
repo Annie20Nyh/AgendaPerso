@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Étudiant — Accueil</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="accueil.css">
+    <link rel="stylesheet" href="general.css">
+    
+</head>
+<body>
+    <div class="app">
+        <!-- --------------------------------------------------------------SIDEBAR------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4.5"></path><path d="M16 2v4"></path><path d="M8 2v4"></path><path d="M3 10h18"></path><path d="m9 16 2 2 4-4"></path></svg></div>
+                <div class="logo-text">Agenda<br>Étudiant</div>
+            </div>
+            <ul class="menu">
+                <li>
+                    <a href="accueil.html" class="menu-item active">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                        <span>Accueil</span>
+                    </a>
+                </li>
+                <li><a href="calendrier.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg><span>Calendrier</span></a></li>
+                <li><a href="taches.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg><span>Tâches</span></a></li>
+                <li><a href="evenements.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg><span>Événements</span></a></li>
+                <li><a href="notifications.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg><span>Notifications</span></a></li>
+                <li><a href="statistiques.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg><span>Statistiques</span></a></li>
+                <li><a href="profil.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg><span>Profil</span></a></li>
+            </ul>
+            <div class="nav nav-bottom">
+                <a href="parametre.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg><span>Paramètres</span></a>
+                <a href="presentation.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg><span>Déconnexion</span></a>
+            </div>
+        </aside>
+
+        <!-- MAIN -->
+        <main class="main">
+            <div class="topbar">
+                <div class="search-box">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input type="text" placeholder="Rechercher (événements, tâches...)">
+                </div>
+                <div class="topbar-right">
+                    <a href="notifications.html" class="icon-btn" aria-label="Notifications">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                        <span class="badge">5</span>
+                    </a>
+                    <div class="user-chip">
+                        <div class="avatar">AB</div>
+                        <span>Ahmed Ben</span>
+                        <span class="chevron">▾</span>
+                    </div>
+                </div>
+            </div>
+
+            <section class="greeting">
+                <h2>Bonjour ! 👋</h2>
+                <p>Voici ce qui se passe aujourd'hui.</p>
+            </section>
+
+            <!-- STAT CARDS -->
+            <section class="stats-row">
+                <div class="stat-card">
+                    <div class="stat-icon icon-purple"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Événements</span>
+                        <span class="stat-value">08 <small>ce mois</small></span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon icon-green"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Tâches terminées</span>
+                        <span class="stat-value">15 <small>ce mois</small></span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon icon-orange"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Tâches en cours</span>
+                        <span class="stat-value">05 <small>ce mois</small></span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon icon-red"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 2H7v4h10V2zM7 22h10v-4H7v4zM5 6h14v12H5V6z"></path></svg></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Tâches en retard</span>
+                        <span class="stat-value">02 <small>ce mois</small></span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CALENDAR + UPCOMING EVENTS -->
+            <section class="content-row">
+                <div class="card calendar-card">
+                    <div class="calendar-header">
+                        <button class="cal-nav" id="prevMonth"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+                        <span class="cal-title" id="calTitle">Juin 2026</span>
+                        <button class="cal-nav" id="nextMonth"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+                        <div class="view-switch">
+                            <button class="view-btn active">Mois</button>
+                            <button class="view-btn">Semaine</button>
+                            <button class="view-btn">Jour</button>
+                        </div>
+                    </div>
+                    <div class="calendar-grid" id="calendarGrid"></div>
+                </div>
+
+                <div class="card upcoming-card">
+                    <div class="card-header">
+                        <h3>Événements à venir</h3>
+                        <a href="evenements.html" class="link-voir-tout">Voir tout</a>
+                    </div>
+
+                    <div class="upcoming-list">
+                        <div class="upcoming-item">
+                            <div class="up-icon icon-purple"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg></div>
+                            <div class="up-info">
+                                <span class="up-title">Examen Java</span>
+                                <span class="up-date">Mercredi 28 Mai - 10:00</span>
+                            </div>
+                            <span class="up-tag tag-purple">Examen</span>
+                        </div>
+                        <div class="upcoming-item">
+                            <div class="up-icon icon-green"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></div>
+                            <div class="up-info">
+                                <span class="up-title">Projet UML</span>
+                                <span class="up-date">Vendredi 06 Juin - 14:00</span>
+                            </div>
+                            <span class="up-tag tag-green">Projet</span>
+                        </div>
+                        <div class="upcoming-item">
+                            <div class="up-icon icon-orange"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></div>
+                            <div class="up-info">
+                                <span class="up-title">Réunion Groupe</span>
+                                <span class="up-date">Lundi 09 Juin - 09:00</span>
+                            </div>
+                            <span class="up-tag tag-orange">Réunion</span>
+                        </div>
+                        <div class="upcoming-item">
+                            <div class="up-icon icon-blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg></div>
+                            <div class="up-info">
+                                <span class="up-title">Cours Web</span>
+                                <span class="up-date">Mardi 17 Juin - 10:00</span>
+                            </div>
+                            <span class="up-tag tag-blue">Cours</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TASKS + STATS -->
+            <section class="content-row bottom-row">
+                <div class="card tasks-card">
+                    <div class="card-header">
+                        <h3>Mes tâches</h3>
+                        <a href="taches.html" class="link-voir-tout">Voir tout</a>
+                    </div>
+                    <div class="task-list">
+                        <label class="task-item">
+                            <input type="checkbox">
+                            <span class="task-name">Réviser le cours de Java</span>
+                            <span class="task-priority priority-eleve">Élevée</span>
+                            <span class="task-date">22 Mai</span>
+                        </label>
+                        <label class="task-item">
+                            <input type="checkbox">
+                            <span class="task-name">Faire le projet UML</span>
+                            <span class="task-priority priority-moyenne">Moyenne</span>
+                            <span class="task-date">24 Mai</span>
+                        </label>
+                        <label class="task-item">
+                            <input type="checkbox">
+                            <span class="task-name">Préparer la présentation</span>
+                            <span class="task-priority priority-faible">Faible</span>
+                            <span class="task-date">27 Mai</span>
+                        </label>
+                        <label class="task-item">
+                            <input type="checkbox">
+                            <span class="task-name">Lire le chapitre 5</span>
+                            <span class="task-priority priority-moyenne">Moyenne</span>
+                            <span class="task-date">30 Mai</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="card chart-card">
+                    <div class="card-header">
+                        <h3>Statistiques</h3>
+                        <span class="cette-semaine">Cette semaine ▾</span>
+                    </div>
+                    <div class="chart-body">
+                        <div class="donut-wrap">
+                            <canvas id="donutChart" width="160" height="160"></canvas>
+                            <div class="donut-center">
+                                <strong>75%</strong>
+                                <span>Productivité</span>
+                            </div>
+                        </div>
+                        <ul class="legend">
+                            <li><span class="dot dot-green"></span>Terminées <b>15</b></li>
+                            <li><span class="dot dot-orange"></span>En cours <b>5</b></li>
+                            <li><span class="dot dot-blue"></span>À faire <b>6</b></li>
+                            <li><span class="dot dot-red"></span>En retard <b>2</b></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        const MOIS_FR = ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"];
+        const JOURS_FR = ["Lun", "Mar", "Mer", "Jeu", "Ven", "Sam", "Dim"];
+        let currentDate = new Date(2026, 5, 1);
+
+        const EVENTS_BY_DAY = {
+            3: [{ label: "Examen Java", type: "purple" }],
+            6: [{ label: "Projet UML", type: "green" }],
+            9: [{ label: "Réunion Groupe 09:00", type: "orange" }],
+            13: [{ label: "Cours Web 15:00", type: "blue" }],
+            16: [{ label: "Présentation 14:00", type: "red" }],
+            17: [{ label: "Rapport BD 10:00", type: "purple" }],
+        };
+        const TODAY_HIGHLIGHT = 22;
+
+        function buildCalendar(date) {
+            const grid = document.getElementById("calendarGrid");
+            const title = document.getElementById("calTitle");
+            grid.innerHTML = "";
+            title.textContent = `${MOIS_FR[date.getMonth()]} ${date.getFullYear()}`;
+
+            JOURS_FR.forEach(j => {
+                const el = document.createElement("div");
+                el.className = "cal-dow";
+                el.textContent = j;
+                grid.appendChild(el);
+            });
+
+            const year = date.getFullYear();
+            const month = date.getMonth();
+            const firstDay = new Date(year, month, 1);
+            let startIndex = firstDay.getDay() - 1;
+            if (startIndex < 0) startIndex = 6;
+            const daysInMonth = new Date(year, month + 1, 0).getDate();
+            const daysInPrevMonth = new Date(year, month, 0).getDate();
+            const totalCells = Math.ceil((startIndex + daysInMonth) / 7) * 7;
+
+            for (let i = 0; i < totalCells; i++) {
+                const cell = document.createElement("div");
+                cell.className = "cal-day";
+                let dayNumber, isOutside = false;
+
+                if (i < startIndex) {
+                    dayNumber = daysInPrevMonth - (startIndex - i - 1);
+                    isOutside = true;
+                } else if (i >= startIndex + daysInMonth) {
+                    dayNumber = i - (startIndex + daysInMonth) + 1;
+                    isOutside = true;
+                } else {
+                    dayNumber = i - startIndex + 1;
+                }
+
+                if (isOutside) cell.classList.add("outside");
+                const numEl = document.createElement("span");
+                numEl.className = "day-num";
+                numEl.textContent = dayNumber;
+
+                if (!isOutside && dayNumber === TODAY_HIGHLIGHT) {
+                    cell.classList.add("today");
+                }
+
+                cell.appendChild(numEl);
+
+                if (!isOutside && EVENTS_BY_DAY[dayNumber]) {
+                    EVENTS_BY_DAY[dayNumber].forEach(evt => {
+                        const evtEl = document.createElement("div");
+                        evtEl.className = `cal-event evt-${evt.type}`;
+                        evtEl.textContent = evt.label;
+                        cell.appendChild(evtEl);
+                    });
+                }
+                grid.appendChild(cell);
+            }
+        }
+
+        function drawDonut() {
+            const canvas = document.getElementById("donutChart");
+            const ctx = canvas.getContext("2d");
+            const data = [
+                { value: 15, color: "#4CAF50" },
+                { value: 5, color: "#FF9800" },
+                { value: 6, color: "#4318FF" },
+                { value: 2, color: "#F44336" },
+            ];
+            const total = data.reduce((s, d) => s + d.value, 0);
+            const cx = canvas.width / 2;
+            const cy = canvas.height / 2;
+            const radius = 70;
+            const lineWidth = 22;
+            let startAngle = -Math.PI / 2;
+
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            data.forEach(slice => {
+                const sliceAngle = (slice.value / total) * Math.PI * 2;
+                ctx.beginPath();
+                ctx.arc(cx, cy, radius, startAngle, startAngle + sliceAngle);
+                ctx.strokeStyle = slice.color;
+                ctx.lineWidth = lineWidth;
+                ctx.lineCap = "butt";
+                ctx.stroke();
+                startAngle += sliceAngle;
+            });
+        }
+
+        document.getElementById("prevMonth").addEventListener("click", () => {
+            currentDate.setMonth(currentDate.getMonth() - 1);
+            buildCalendar(currentDate);
+        });
+        document.getElementById("nextMonth").addEventListener("click", () => {
+            currentDate.setMonth(currentDate.getMonth() + 1);
+            buildCalendar(currentDate);
+        });
+        document.querySelectorAll(".view-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                document.querySelectorAll(".view-btn").forEach(b => b.classList.remove("active"));
+                btn.classList.add("active");
+            });
+        });
+        document.querySelectorAll(".nav-item").forEach(item => {
+            item.addEventListener("click", () => {
+                document.querySelectorAll(".nav-item").forEach(i => i.classList.remove("active"));
+                item.classList.add("active");
+            });
+        });
+        document.querySelectorAll(".task-item input[type='checkbox']").forEach(box => {
+            box.addEventListener("change", () => {
+                const name = box.closest(".task-item").querySelector(".task-name");
+                name.style.textDecoration = box.checked ? "line-through" : "none";
+                name.style.color = box.checked ? "var(--text-soft)" : "var(--text-dark)";
+            });
+        });
+
+        buildCalendar(currentDate);
+        drawDonut();
+    </script>
+</body>
+</html>

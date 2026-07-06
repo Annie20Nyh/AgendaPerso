@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes tâches - Agenda Étudiant</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="taches.css">
+    <link rel="stylesheet" href="general.css">
+</head>
+
+<body>
+    <div class="app">
+        <!-- Sidebar et Main Content identiques au code précédent -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 10.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4.5">
+                        </path>
+                        <path d="M16 2v4"></path>
+                        <path d="M8 2v4"></path>
+                        <path d="M3 10h18"></path>
+                        <path d="m9 16 2 2 4-4"></path>
+                    </svg></div>
+                <div class="logo-text">Agenda<br>Étudiant</div>
+            </div>
+            <ul class="menu">
+                <li>
+                    <a href="accueil.html" class="menu-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                        <span>Accueil</span>
+                    </a>
+                </li>
+                <li><a href="calendrier.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg><span>Calendrier</span></a></li>
+                <li><a href="taches.html" class="menu-item active"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="9 11 12 14 22 4"></polyline>
+                            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                        </svg><span>Tâches</span></a></li>
+                <li><a href="evenements.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+                        </svg><span>Événements</span></a></li>
+                <li><a href="notifications.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                        </svg><span>Notifications</span></a></li>
+                <li><a href="statistiques.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="20" x2="18" y2="10"></line>
+                            <line x1="12" y1="20" x2="12" y2="4"></line>
+                            <line x1="6" y1="20" x2="6" y2="14"></line>
+                        </svg><span>Statistiques</span></a></li>
+                <li><a href="profil.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg><span>Profil</span></a></li>
+            </ul>
+            <div class="nav nav-bottom">
+                <a href="parametre.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path
+                            d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+                        </path>
+                    </svg><span>Paramètres</span></a>
+                <a href="presentation.html" class="menu-item"><svg width="18" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                        <polyline points="16 17 21 12 16 7"></polyline>
+                        <line x1="21" y1="12" x2="9" y2="12"></line>
+                    </svg><span>Déconnexion</span></a>
+            </div>
+        </aside>
+
+        <main class="main">
+            <div class="page-header">
+                <h1 class="page-title">Mes tâches</h1>
+                <button class="btn-add">
+                    <i class="material-icons">add</i>
+                    Ajouter une tâche
+                </button>
+            </div>
+
+            <div class="tabs">
+                <button class="tab active">Toutes</button>
+                <button class="tab">À faire</button>
+                <button class="tab">En cours</button>
+                <button class="tab">Terminées</button>
+                <button class="tab">En retard</button>
+            </div>
+
+            <div class="tasks-container">
+                <div class="table-header">
+                    <div class="table-header-item">Tâche</div>
+                    <div class="table-header-item">Priorité</div>
+                    <div class="table-header-item">Deadline</div>
+                    <div class="table-header-item">Statut</div>
+                    <div class="table-header-item">Action</div>
+                </div>
+
+                <div class="task-row">
+                    <div style="display: flex; align-items: center;">
+                        <input type="checkbox" class="task-checkbox">
+                        <span class="task-title">Réviser le cours de Java</span>
+                    </div>
+                    <span class="tag priority-tag urgent">Urgent</span>
+                    <span style="font-size: 14px; color: var(--text-dark);">22 Mai 2026</span>
+                    <span class="tag status-tag to-do">À faire</span>
+                    <button class="action-btn">
+                        <i class="material-icons">more_vert</i>
+                    </button>
+                </div>
+
+                <div class="task-row">
+                    <div style="display: flex; align-items: center;">
+                        <input type="checkbox" class="task-checkbox">
+                        <span class="task-title">Finir le projet UML</span>
+                    </div>
+                    <span class="tag priority-tag important">Important</span>
+                    <span style="font-size: 14px; color: var(--text-dark);">24 Mai 2026</span>
+                    <span class="tag status-tag to-do">À faire</span>
+                    <button class="action-btn">
+                        <i class="material-icons">more_vert</i>
+                    </button>
+                </div>
+
+                <div class="task-row">
+                    <div style="display: flex; align-items: center;">
+                        <input type="checkbox" class="task-checkbox">
+                        <span class="task-title">Préparer la présentation</span>
+                    </div>
+                    <span class="tag priority-tag medium">Moyenne</span>
+                    <span style="font-size: 14px; color: var(--text-dark);">27 Mai 2026</span>
+                    <span class="tag status-tag to-do">À faire</span>
+                    <button class="action-btn">
+                        <i class="material-icons">more_vert</i>
+                    </button>
+                </div>
+
+                <div class="task-row">
+                    <div style="display: flex; align-items: center;">
+                        <input type="checkbox" class="task-checkbox">
+                        <span class="task-title">Lire le chapitre 5</span>
+                    </div>
+                    <span class="tag priority-tag easy">Facile</span>
+                    <span style="font-size: 14px; color: var(--text-dark);">30 Mai 2026</span>
+                    <span class="tag status-tag to-do">À faire</span>
+                    <button class="action-btn">
+                        <i class="material-icons">more_vert</i>
+                    </button>
+                </div>
+
+                <div class="task-row">
+                    <div style="display: flex; align-items: center;">
+                        <input type="checkbox" class="task-checkbox" checked>
+                        <span class="task-title">Acheter la liste</span>
+                    </div>
+                    <span class="tag priority-tag easy">Facile</span>
+                    <span style="font-size: 14px; color: var(--text-dark);">20 Mai 2026</span>
+                    <span class="tag status-tag completed">Terminée</span>
+                    <button class="action-btn">
+                        <i class="material-icons">more_vert</i>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Active menu item
+        document.querySelectorAll('.menu-item').forEach(item => {
+            item.addEventListener('click', function () {
+                document.querySelectorAll('.menu-item').forEach(i => i.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Tabs functionality
+        document.querySelectorAll('.tab').forEach(tab => {
+            tab.addEventListener('click', function () {
+                document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Add task button
+        document.querySelector('.btn-add').addEventListener('click', function () {
+            alert('Formulaire d\'ajout de tâche à implémenter');
+        });
+
+        // Task checkboxes
+        document.querySelectorAll('.task-checkbox').forEach(checkbox => {
+            checkbox.addEventListener('change', function () {
+                const row = this.closest('.task-row');
+                const statusTag = row.querySelector('.status-tag');
+
+                if (this.checked) {
+                    statusTag.textContent = 'Terminée';
+                    statusTag.className = 'tag status-tag completed';
+                } else {
+                    statusTag.textContent = 'À faire';
+                    statusTag.className = 'tag status-tag to-do';
+                }
+            });
+        });
+
+        // Action buttons
+        document.querySelectorAll('.action-btn').forEach(btn => {
+            btn.addEventListener('click', function (e) {
+                e.stopPropagation();
+                alert('Menu d\'actions à implémenter');
+            });
+        });
+    </script>
+</body>
+
+</html>

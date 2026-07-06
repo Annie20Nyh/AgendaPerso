@@ -1,0 +1,259 @@
+/* Réinitialisation globale et typographie */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #F8F9FA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    color: #333333;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+}
+
+/* Structure de la carte principale */
+.card {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+    padding: 40px;
+    border: 1px solid #EAEAEA;
+}
+
+/* En-tête avec le logo */
+.app-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.logo-icon {
+    background-color: #3B9DF4;
+    color: #FFFFFF;
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app-info h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #111111;
+    margin-bottom: 2px;
+}
+
+.app-info p {
+    font-size: 0.85rem;
+    color: #666666;
+}
+
+/* Alignement des deux blocs principaux */
+.card-content {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+/* Section Illustration */
+.illustration-side {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.promo-img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Section Formulaire */
+.form-side {
+    background: #FFFFFF;
+    border: 1px solid #F0F0F0;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.01);
+}
+
+.login-form h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #111111;
+}
+
+/* Champs de saisie */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #222222;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #E0E0E0;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    color: #333333;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-group input::placeholder {
+    color: #A0A0A0;
+}
+
+.input-group input:focus {
+    border-color: #3B9DF4;
+}
+
+/* Conteneur spécifique pour le mot de passe */
+.password-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #888888;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+/* Options de connexion (cases à cocher et liens) */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    margin-bottom: 25px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    color: #555555;
+}
+
+.remember-me input {
+    accent-color: #3B9DF4;
+    cursor: pointer;
+}
+
+.forgot-password {
+    color: #3B9DF4;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Bouton de validation */
+.submit-btn {
+    width: 100%;
+    background-color: #3B9DF4;
+    color: #FFFFFF;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-bottom: 25px;
+}
+
+.submit-btn:hover {
+    background-color: #1988E1;
+}
+
+/* Lien de redirection vers l'inscription */
+.signup-redirect {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #555555;
+}
+
+.signup-redirect a {
+    color: #3B9DF4;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Adaptation Responsive pour tablettes et mobiles */
+@media (max-width: 768px) {
+    .card-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .illustration-side {
+        order: 2; /* Passe l'image sous le formulaire sur mobile */
+    }
+    
+    .card {
+        padding: 20px;
+    }
+}
+
+/* Style pour le bouton en cours de chargement */
+.submit-btn.loading {
+    background-color: #3B9DF4;
+    color: transparent;
+    position: relative;
+    cursor: not-allowed;
+}
+
+/* Création de l'indicateur de chargement rotatif (spinner) */
+.submit-btn.loading::after {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    border: 2px solid transparent;
+    border-top-color: #FFFFFF;
+    border-radius: 50%;
+    animation: button-spinner 0.6s linear infinite;
+}
+
+@keyframes button-spinner {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
